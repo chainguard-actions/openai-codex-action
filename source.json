@@ -1,6 +1,16 @@
 {
   "owner": "openai",
   "repo": "codex-action",
-  "version": "",
-  "url": "https://github.com/openai/codex-action"
+  "version": "v1.14",
+  "commit_sha": "306c6a196a99dcc6582530c396a19d2672d5e9ec",
+  "url": "https://github.com/openai/codex-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/openai/codex-action/v1.14/sha256-8558edb806f29864d3c616827f6e021568924ca0c1a86cc9359d4059af25f277.tar.gz",
+    "sha256": "8558edb806f29864d3c616827f6e021568924ca0c1a86cc9359d4059af25f277",
+    "size_bytes": 913162
+  }
 }
